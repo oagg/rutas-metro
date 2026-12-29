@@ -1,0 +1,17 @@
+# Archivos generados por Java y Maven
+/target/
+/bin/
+/out/
+*.class
+
+# Configuración local del editor
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
